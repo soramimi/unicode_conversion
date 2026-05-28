@@ -1,0 +1,6 @@
+myapp
+unicode_conversion_test
+build/
+*.user
+*.d
+*.o
